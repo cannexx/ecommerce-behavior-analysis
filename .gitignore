@@ -1,0 +1,17 @@
+# 데이터 파일은 올리지 않는다
+*.csv
+*.csv.gz
+*.zip
+*.gz
+*.parquet
+*.feather
+*.pkl
+*.h5
+data/
+
+# 노트북 체크포인트·파이썬 캐시
+.ipynb_checkpoints/
+__pycache__/
+
+# OS
+.DS_Store
